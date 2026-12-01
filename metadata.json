@@ -1,0 +1,6 @@
+{
+  "name": "KIRIYA — Architectural Sanctuaries",
+  "description": "Quiet Japanese hospitality across Kyoto, Naoshima, Hakone, and Yakushima. Architectural sanctuaries, seasonal kaiseki dining, thermal waters, and concierge reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
